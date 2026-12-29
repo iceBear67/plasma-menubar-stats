@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "iceBear67"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "System monitor panel applet with CPU user/system history, per-core rings, top processes, Intel GPU gauges, load average, and uptime",
+        "Icon": "utilities-system-monitor",
+        "Id": "io.github.icebear67.plasmamenubarstats",
+        "License": "GPL-3.0-or-later",
+        "Name": "Menubar Stats",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

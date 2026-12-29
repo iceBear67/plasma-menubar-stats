@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="updateIntervalMs" type="Int">
+            <default>1000</default>
+        </entry>
+        <entry name="historyLength" type="Int">
+            <default>80</default>
+        </entry>
+        <entry name="showGpuInPanel" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showGpuSection" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="temperatureUnit" type="String">
+            <default>C</default>
+        </entry>
+        <entry name="normalizeProcessCpu" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="gpuDeviceIndex" type="Int">
+            <default>-1</default>
+        </entry>
+    </group>
+</kcfg>
